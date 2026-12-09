@@ -1,0 +1,16 @@
+{
+  "float": [
+    {
+      "name": "page_text_font_size",
+      "value": "16fp"
+    },
+    {
+      "name": "studio_rail_width",
+      "value": "236vp"
+    },
+    {
+      "name": "studio_inspector_width",
+      "value": "372vp"
+    }
+  ]
+}

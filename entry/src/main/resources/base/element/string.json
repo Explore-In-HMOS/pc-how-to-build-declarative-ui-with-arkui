@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ArkUI declarative UI, component reuse, freezing and state management studio for HarmonyOS PC."
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Declarative UI Studio workspace"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Declarative UI Studio"
+    }
+  ]
+}
